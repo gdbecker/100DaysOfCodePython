@@ -16,8 +16,8 @@ Web Development
 
 ### Links
 
-- [Live Demo - HTML Version](https://041-044-personal-site-html-gdbecker.replit.app/)
-- [Live Demo - CSS Version](https://041-044-personal-site-css-gdbecker.replit.app/)
+- [Live Demo - HTML Version](https://py100-041-4-personalsitehtml-gdbecker.netlify.app)
+- [Live Demo - CSS Version](https://py100-041-4-personalsitecss-gdbecker.netlify.app)
 
 ### Tools & Packages
 

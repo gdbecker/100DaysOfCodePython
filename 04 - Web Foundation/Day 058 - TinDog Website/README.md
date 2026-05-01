@@ -12,7 +12,7 @@ Web Development
 
 ### Links
 
-- [Live Demo](https://058-tin-dog-website-gdbecker.replit.app/)
+- [Live Demo](https://py100-058-tindog-website-gdbecker.netlify.app)
 
 ### Tools & Packages
 
