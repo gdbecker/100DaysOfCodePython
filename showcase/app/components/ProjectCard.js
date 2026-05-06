@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { FaGithub } from 'react-icons/fa';
 import styles from '../styles/dynamicStyles';
 
-function ProjectCard({ id, img, title, code_url, types, level }) {
+function ProjectCard({ id, img, title, code_url, demo_url, types, level }) {
 
   // Get specific Tailwind class based on CSS and project types
   function getCSS(category, type) {
@@ -31,9 +31,8 @@ function ProjectCard({ id, img, title, code_url, types, level }) {
       <div className="flex-auto grid grid-cols-1 px-5 py-3 pb-1 text-gray">
         <div className="flex flex-row items-center justify-between">
           <Link 
-            href={{
-              pathname: `/${id}`
-            }}
+            href={demo_url}
+            target="_blank"
             className="py-2 text-xl font-sourceSansProBold relative no-underline lg:text-md"><span className={`${getCSS('shadow', types[0])}`}>{title}</span></Link>
         </div>
         <div className="grid grid-cols-2 items-end justify-between py-3 font-sourceSansProRegular text-md lg:text-sm">

@@ -16,6 +16,10 @@ Design
 
 ![](./4.jpg)
 
+### Links
+
+- [Live Demo](https://blush-glamorous-otter-75.mypinata.cloud/ipfs/bafybeiclbdsqewt6fgug7to4ggs2xcs2a72vmcqi5nd2qtzl3jxfxtahee)
+
 ### Tools & Packages
 
 - [Canva](https://www.canva.com)
@@ -26,6 +30,5 @@ Design
 
 ## Author
 
-- Website - [Garrett Becker]()
 - Replit - [@gdbecker](https://replit.com/@gdbecker)
 - LinkedIn - [Garrett Becker](https://www.linkedin.com/in/garrett-becker-923b4a106/)

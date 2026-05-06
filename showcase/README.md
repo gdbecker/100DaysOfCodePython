@@ -4,7 +4,9 @@ Showcase site displaying projects I created via the [100 Days of Code: Python co
 
 ## Links
 
-[Live URL](https://100-days-of-code-python-gdbecker.netlify.app)
+[Live URL](https://gdbeckershowcasepython.netlify.app)
+
+!["showcase"](./showcase.png)
 
 ## Built with
 
@@ -18,6 +20,5 @@ Showcase site displaying projects I created via the [100 Days of Code: Python co
 
 ## Author
 
-- Website - [Garrett Becker]()
 - Replit - [@gdbecker](https://replit.com/@gdbecker)
 - LinkedIn - [Garrett Becker](https://www.linkedin.com/in/garrett-becker-923b4a106/)

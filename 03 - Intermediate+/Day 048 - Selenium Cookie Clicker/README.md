@@ -4,6 +4,5 @@ See this project in more detail [here](https://github.com/gdbecker/100DaysOfCode
 
 ## Author
 
-- Website - [Garrett Becker]()
 - Replit - [@gdbecker](https://replit.com/@gdbecker)
 - LinkedIn - [Garrett Becker](https://www.linkedin.com/in/garrett-becker-923b4a106/)

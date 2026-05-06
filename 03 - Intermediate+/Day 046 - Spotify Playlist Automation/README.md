@@ -12,6 +12,10 @@ API, Automation, Web Scraping
 
 ### Links
 
+- [Live Demo](https://blush-glamorous-otter-75.mypinata.cloud/ipfs/bafybeicjrww67unhjkfdeqbsbbntzbrozarbzjzle4vrzfbynh6jpm3h44)
+
+### Links
+
 - No live demo available due to sensitive info
 
 ### Tools & Packages
@@ -36,6 +40,5 @@ API, Automation, Web Scraping
 
 ## Author
 
-- Website - [Garrett Becker]()
 - Replit - [@gdbecker](https://replit.com/@gdbecker)
 - LinkedIn - [Garrett Becker](https://www.linkedin.com/in/garrett-becker-923b4a106/)
